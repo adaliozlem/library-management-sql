@@ -1,6 +1,6 @@
 # Library Management System - SQL Project
 
-A comprehensive SQL database project demonstrating library management operations including books, authors, members, and loan tracking.
+A PostgreSQL database project demonstrating relational design and analysis queries for a library system — books, authors, members, and loan tracking.
 
 ## Project Overview
 
@@ -110,8 +110,8 @@ library-management-sql/
 
 ## Author
 
-**Ozlem Adali**
-- Data Analyst Level 4
+**Ozlem Adali (Yuzlem Adala)**
+- NCFE Level 4 Diploma: Data Analyst
 - Location: London, UK
 
 ## License
